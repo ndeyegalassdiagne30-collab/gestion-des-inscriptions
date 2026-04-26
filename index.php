@@ -17,6 +17,9 @@ do{
         case 1:
             menuEtudiant();
             break;
+        case 2:
+            menuFormation();
+            break;
         case 3:
             exit;
     }
